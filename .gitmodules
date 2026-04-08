@@ -1,0 +1,9 @@
+[submodule "ARENA_3.0"]
+	path = ARENA_3.0
+	url = https://github.com/callummcdougall/ARENA_3.0.git
+[submodule "geometry-of-truth"]
+	path = geometry-of-truth
+	url = https://github.com/saprmarks/geometry-of-truth.git
+[submodule "deception-detection"]
+	path = deception-detection
+	url = https://github.com/ApolloResearch/deception-detection.git
